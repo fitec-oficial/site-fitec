@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <title>FITEC 2026 – Feira de Inovação, Tecnologia e Ciências</title>
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1429251204970019');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1429251204970019&amp;ev=PageView&amp;noscript=1"></noscript>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="true">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; overflow-x: hidden; background: #1F1346; }
+    a { text-decoration: none; }
+    img { display: block; }
+
+    .sec-pad { padding: 88px 0; }
+    .inner { max-width: 1224px; margin: 0 auto; padding: 0 clamp(24px,4vw,60px); }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+    .grid-2-center { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+    .grid-2-info { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin-bottom: 52px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 28px; }
+    .grid-footer { display: grid; grid-template-columns: 2fr 1fr; gap: 60px; margin-bottom: 48px; align-items: start; }
+    .grid-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; max-width: 680px; }
+
+    .fotos-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .foto-grid-item { width: 100%; height: 220px; object-fit: cover; border-radius: 14px; box-shadow: 0 8px 30px rgba(0,0,0,0.35); }
+    .kids-photo { width: 100%; height: 100%; object-fit: cover; transform: scale(1.14); display: block; }
+    .kids-photo-box { overflow: hidden; border-radius: 16px; }
+
+    @media (max-width: 768px) {
+      .sec-pad { padding: 56px 0; }
+
+      .grid-2,
+      .grid-2-center,
+      .grid-2-info,
+      .grid-footer { grid-template-columns: 1fr; gap: 32px; }
+
+      .grid-3 { grid-template-columns: 1fr; gap: 16px; }
+
+      .grid-btns { grid-template-columns: 1fr; max-width: 100%; }
+
+      .foto-grid-item { height: 150px; }
+
+      .hide-mobile { display: none; }
+    }
+  </style>
+</helmet>
+
+<!-- ===== NAV FIXO ===== -->
+<nav style="position:fixed; top:0; left:0; right:0; z-index:100; height:72px; background:rgba(15,6,40,0.45); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); display:flex; align-items:center; justify-content:flex-end; padding:0 clamp(20px,5vw,80px);">
+  <div style="display:flex; gap:10px; align-items:center;">
+    <a href="#fitec-kids" style="background:rgba(62,162,221,0.15); color:#3ea2dd; border:1px solid rgba(62,162,221,0.35); font-family:'Inter',sans-serif; font-size:15px; font-weight:600; padding:11px 20px; border-radius:28px; white-space:nowrap;">FITEC Kids</a>
+  </div>
+</nav>
+
+<!-- ===== HERO / BANNER ===== -->
+<div style="width:100%; line-height:0; background:#1F1346;">
+  <img src="uploads/banner_site_sem_data.png" alt="FITEC 2026 – Feira de Inovação, Tecnologia e Ciências" style="width:100%; display:block; object-fit:cover;">
+</div>
+
+<!-- ===== A FITEC ESTÁ ACONTECENDO ===== -->
+<section class="sec-pad" style="background:#673de6; text-align:center;">
+  <div style="max-width:760px; margin:0 auto; padding:0 clamp(24px,4vw,60px);">
+    <h1 style="font-family:'Inter',sans-serif; font-size:clamp(28px,5vw,56px); font-weight:900; color:#ffffff; line-height:1.1; letter-spacing:-1px; margin-bottom:20px;">A 25ª FITEC foi um sucesso!</h1>
+    <p style="font-family:'Inter',sans-serif; font-size:clamp(16px,1.5vw,21px); color:#ffffff; line-height:1.6; margin-bottom:36px;">Obrigado a todos que participaram. Acompanhe a FITEC nas redes sociais para ficar por dentro das novidades da próxima edição.</p>
+    <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+      <a href="https://www.instagram.com/fitec.oficial" target="_blank" rel="noopener noreferrer" style="background:#ffffff; color:#1F1346; font-family:'Inter',sans-serif; font-size:16px; font-weight:700; padding:16px 32px; border-radius:28px;">Seguir @fitec.oficial</a>
+      <a href="finalistas-kids/" style="background:rgba(255,255,255,0.15); color:#ffffff; border:2px solid rgba(255,255,255,0.5); font-family:'Inter',sans-serif; font-size:16px; font-weight:600; padding:14px 30px; border-radius:28px;">Finalistas Kids</a>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ===== SEÇÃO 2: Por que participar da FITEC? ===== -->
+<section class="sec-pad" style="background:linear-gradient(160deg,#1F1346 0%,#2f1c6a 60%,#3d2485 100%);">
+  <div class="inner">
+    <div>
+      <div>
+        <h1 style="font-family:'Inter',sans-serif; font-size:clamp(26px,3.5vw,46px); font-weight:800; color:#ffffff; line-height:1.15; margin-bottom:28px;">Por que participar da FITEC?</h1>
+        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.2vw,18px); color:#c9c3e8; line-height:1.78; margin-bottom:20px;">A FITEC é muito mais do que uma feira — é uma oportunidade única de transformar ideias em descobertas. Participar da Feira de Inovação, Tecnologia e Ciências é mergulhar no universo da pesquisa, ser impactado por soluções para problemas reais e mostrar seu potencial como jovem cientista para uma comunidade acadêmica extensa!</p>
+        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.2vw,18px); color:#c9c3e8; line-height:1.78; margin-bottom:20px;">A FITEC é o espaço ideal para quem tem curiosidade, criatividade e vontade de fazer a diferença! Nela você vive a experiência da pesquisa, é reconhecido pelo seu talento e conhece um futuro de possibilidades. A FITEC é o seu lugar, jovem cientista.</p>
+        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.2vw,18px); color:#ffffff; line-height:1.78; margin-bottom:40px; font-weight:700;">Descubra, experimente e inove. Te esperamos na 25ª da FITEC!</p>
+        <div class="fotos-grid">
+          <img class="foto-grid-item" src="uploads/foto1.JPG" alt="Foto da FITEC">
+          <img class="foto-grid-item" src="uploads/foto2.JPG" alt="Foto da FITEC">
+          <img class="foto-grid-item" src="uploads/foto3.JPG" alt="Foto da FITEC">
+          <img class="foto-grid-item" src="uploads/foto4.JPG" alt="Foto da FITEC">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SEÇÃO 3: Informações Importantes ===== -->
+<section class="sec-pad" style="background:linear-gradient(160deg,#2f1c6a 0%,#1F1346 100%);">
+  <div class="inner">
+    <div style="margin-bottom:48px;">
+      <h3 style="font-family:'Inter',sans-serif; font-size:clamp(24px,3vw,40px); font-weight:800; color:#ffffff; margin-bottom:12px;">Informações Importantes</h3>
+      <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.3vw,19px); color:#a89cd4;">Regulamento e documentos de referência da FITEC 2026.</p>
+    </div>
+    <div class="grid-2-info">
+      <div style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.12); border-radius:16px; padding:28px;">
+        <p style="font-family:'Inter',sans-serif; font-size:12px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:#8c85ff; margin-bottom:14px;">Formato de participação</p>
+        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.1vw,17px); color:#c9c3e8; line-height:1.78;">A exposição dos projetos acontece no formato presencial, na cidade de Londrina-PR. Podem expor seus projetos grupos de até 3 alunos ou alunos que conduzem pesquisas de forma individual.</p>
+      </div>
+      <div style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.12); border-radius:16px; padding:28px;">
+        <p style="font-family:'Inter',sans-serif; font-size:12px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:#8c85ff; margin-bottom:14px;">Quem pode participar?</p>
+        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.1vw,17px); color:#c9c3e8; line-height:1.78;">Estudantes de escolas públicas e privadas de todo o Brasil, a partir do 6° ano do Ensino Fundamental Anos Finais ao último ano do Ensino Médio regular/técnico.</p>
+      </div>
+    </div>
+    <div class="grid-btns">
+      <a href="uploads/edital_fitec.pdf" download="edital_fitec.pdf" style="background:#ffffff; color:#1F1346; font-family:'Inter',sans-serif; font-size:15px; font-weight:700; padding:16px 24px; border-radius:14px; display:flex; align-items:center; gap:10px; justify-content:center; text-align:center;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+        Baixar edital da FITEC
+      </a>
+      <a href="uploads/modelo_relatorio_fitec.docx" download="modelo_relatorio_fitec.docx" style="background:rgba(255,255,255,0.10); color:#ffffff; border:1px solid rgba(255,255,255,0.25); font-family:'Inter',sans-serif; font-size:15px; font-weight:600; padding:16px 24px; border-radius:14px; display:flex; align-items:center; gap:10px; justify-content:center; text-align:center;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+        Baixar modelo de relatório
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SEÇÃO 4: FITEC KIDS 2026 ===== -->
+<section id="fitec-kids" class="sec-pad" style="position:relative; overflow:hidden; background:#150b34;">
+  <div class="inner" style="position:relative; z-index:1;">
+    <div class="grid-2-center">
+      <div>
+        <h1 style="font-family:'Inter',sans-serif; font-size:clamp(30px,4vw,52px); font-weight:900; color:#ffffff; margin-bottom:28px;">FITEC KIDS 2026</h1>
+        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.1vw,17px); color:#ddd8f5; line-height:1.78; margin-bottom:20px;">A ciência começa nas primeiras descobertas. Por isso, acontece mais uma edição da FITEC Kids, feira dedicada aos pequenos pesquisadores da Educação Infantil ao 5º ano do Ensino Fundamental.</p>
+        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.1vw,17px); color:#ddd8f5; line-height:1.78; margin-bottom:20px;">Em 2026, a FITEC Kids receberá mais de 100 projetos de estudantes de todo o município, promovendo um ambiente de troca de experiências, criatividade e incentivo à investigação científica desde a infância. Acreditamos que despertar a curiosidade e valorizar as perguntas das crianças é o primeiro passo para formar cidadãos críticos, criativos e preparados para transformar o mundo.</p>
+        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.1vw,17px); color:#ddd8f5; line-height:1.78; margin-bottom:36px;">Confira a lista de projetos finalistas da FITEC Kids.</p>
+        <a href="finalistas-kids/" style="display:inline-flex; align-items:center; gap:10px; background:#3ea2dd; color:#ffffff; font-family:'Inter',sans-serif; font-size:16px; font-weight:700; padding:16px 32px; border-radius:28px;">
+          Ver finalistas Kids
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+      <div>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
+        <div class="kids-photo-box" style="grid-column:1 / -1; height:280px;"><img class="kids-photo" src="uploads/kids1.jpeg" alt="FITEC Kids"></div>
+        <div class="kids-photo-box" style="height:200px;"><img class="kids-photo" src="uploads/kids2.jpeg" alt="FITEC Kids"></div>
+        <div class="kids-photo-box" style="height:200px;"><img class="kids-photo" src="uploads/kids3.jpeg" alt="FITEC Kids"></div>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SEÇÃO 6: Localização ===== -->
+<section class="sec-pad" style="background:linear-gradient(160deg,#2f1c6a 0%,#1F1346 100%);">
+  <div class="inner">
+    <div class="grid-2">
+      <div>
+        <h3 style="font-family:'Inter',sans-serif; font-size:clamp(24px,3vw,40px); font-weight:800; color:#ffffff; margin-bottom:24px;">Localização</h3>
+        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.1vw,17px); color:#c9c3e8; line-height:1.78; margin-bottom:16px;">A FITEC - Feira de Inovação, Tecnologia e Ciências&nbsp;será realizada no Parque de Exposições Governador Ney Braga, em Londrina – PR.</p>
+        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.1vw,17px); color:#c9c3e8; line-height:1.78; margin-bottom:40px;">O espaço é amplamente utilizado para eventos de grande porte na cidade, oferecendo infraestrutura adequada para exposição de projetos, circulação de visitantes e realização de atividades científicas.</p>
+        <div style="display:grid; grid-template-columns:1fr; gap:24px;">
+          <div style="border-left:3px solid #673de6; padding-left:16px;">
+            <p style="font-family:'Inter',sans-serif; font-size:12px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:#8c85ff; margin-bottom:10px;">Endereço</p>
+            <p style="font-family:'Inter',sans-serif; font-size:15px; color:#ddd8f5; line-height:1.6;">Av. Tiradentes, 6275 - Cilo 2, Londrina - PR, 86072-000</p>
+          </div>
+          
+        </div>
+      </div>
+      <div>
+        <iframe src="https://maps.google.com/maps?q=Parque+de+Expo+Governador+Ney+Braga+Av+Tiradentes+6275+Londrina+PR&amp;output=embed" width="100%" height="420" style="border:0; border-radius:16px; box-shadow:0 8px 32px rgba(0,0,0,0.4); display:block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Localização da FITEC">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SEÇÃO: Feiras Afiliadas ===== -->
+<section class="sec-pad" style="background:linear-gradient(160deg,#1F1346 0%,#2f1c6a 100%); position:relative; overflow:hidden;">
+  <div style="position:absolute; top:-160px; right:-160px; width:600px; height:600px; background:radial-gradient(circle,rgba(103,61,230,0.2) 0%,transparent 65%); pointer-events:none;"></div>
+  <div class="inner" style="position:relative; z-index:1; display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center;">
+
+    <div>
+      <div style="display:inline-flex; align-items:center; gap:8px; background:rgba(140,133,255,0.12); border:1px solid rgba(140,133,255,0.25); border-radius:40px; padding:7px 16px; margin-bottom:24px;">
+        <span style="width:6px; height:6px; border-radius:50%; background:#8c85ff; display:inline-block;"></span>
+        <span style="font-family:'Inter',sans-serif; font-size:12px; font-weight:700; color:#8c85ff; letter-spacing:0.07em; text-transform:uppercase;">Credenciamento 2027</span>
+      </div>
+      <h2 style="font-family:'Inter',sans-serif; font-size:clamp(26px,3.5vw,46px); font-weight:900; color:#ffffff; line-height:1.1; margin-bottom:24px; letter-spacing:-1px;">Ganhe acesso direto às maiores feiras do Brasil e do mundo.</h2>
+      <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.2vw,18px); color:#c9c3e8; line-height:1.78; margin-bottom:36px;">Vencedores da FITEC entram como finalistas diretos em <strong style="color:#ffffff;">12 feiras parceiras</strong> para a edição 2027 — incluindo competições internacionais — sem passar por nova seleção.</p>
+      <a href="feiras-afiliadas/" style="display:inline-flex; align-items:center; gap:10px; background:#ffffff; color:#1F1346; font-family:'Inter',sans-serif; font-size:16px; font-weight:700; padding:16px 32px; border-radius:28px;">
+        Ver todas as feiras afiliadas
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+      </a>
+    </div>
+
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+      <div style="background:rgba(255,255,255,0.06); border:1px solid rgba(140,133,255,0.2); border-radius:14px; padding:20px 18px;">
+        <p style="font-family:'Inter',sans-serif; font-size:11px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:#8c85ff; margin-bottom:8px;">Internacional</p>
+        <p style="font-family:'Inter',sans-serif; font-size:16px; font-weight:700; color:#ffffff; line-height:1.3;">Genius Olympiad</p>
+        <p style="font-family:'Inter',sans-serif; font-size:12px; color:rgba(255,255,255,0.45); margin-top:4px;">Rochester, NY — EUA</p>
+      </div>
+      <div style="background:rgba(255,255,255,0.06); border:1px solid rgba(140,133,255,0.2); border-radius:14px; padding:20px 18px;">
+        <p style="font-family:'Inter',sans-serif; font-size:11px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:#8c85ff; margin-bottom:8px;">Internacional</p>
+        <p style="font-family:'Inter',sans-serif; font-size:16px; font-weight:700; color:#ffffff; line-height:1.3;">Mostratec</p>
+        <p style="font-family:'Inter',sans-serif; font-size:12px; color:rgba(255,255,255,0.45); margin-top:4px;">Novo Hamburgo, RS</p>
+      </div>
+      <div style="background:rgba(255,255,255,0.06); border:1px solid rgba(140,133,255,0.2); border-radius:14px; padding:20px 18px;">
+        <p style="font-family:'Inter',sans-serif; font-size:11px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:#8c85ff; margin-bottom:8px;">Nacional</p>
+        <p style="font-family:'Inter',sans-serif; font-size:16px; font-weight:700; color:#ffffff; line-height:1.3;">FEBRACE</p>
+        <p style="font-family:'Inter',sans-serif; font-size:12px; color:rgba(255,255,255,0.45); margin-top:4px;">USP, São Paulo, SP</p>
+      </div>
+      <div style="background:#673de6; border:1px solid rgba(255,255,255,0.15); border-radius:14px; padding:20px 18px; display:flex; align-items:center; justify-content:center;">
+        <p style="font-family:'Inter',sans-serif; font-size:28px; font-weight:900; color:#ffffff; text-align:center; line-height:1.1;">+9<br><span style="font-size:13px; font-weight:600; opacity:0.8;">feiras parceiras</span></p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== PATROCINADORES ===== -->
+<section style="background:#0a0618; color:#ffffff; padding:64px 0 16px; border-top:1px solid rgba(255,255,255,0.08);">
+  <div class="inner" style="display:flex; flex-direction:column; gap:52px;">
+    <div><p style="font-family:'Inter',sans-serif; font-size:12px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#8c85ff; text-align:center; margin:0 0 24px;">Realização</p><div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:28px 48px;"><img src="uploads/patrocinadores/trilhar.png" alt="Instituto Trilhar" style="height:56px; width:auto; max-width:100%; object-fit:contain;"><img src="uploads/patrocinadores/estacao43.png" alt="Estação 43" style="height:64px; width:auto; max-width:100%; object-fit:contain;"><img src="uploads/patrocinadores/uel.png" alt="Universidade Estadual de Londrina" style="height:68px; width:auto; max-width:100%; object-fit:contain;"></div></div>
+    <div><p style="font-family:'Inter',sans-serif; font-size:12px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#8c85ff; text-align:center; margin:0 0 24px;">Patrocínio</p><div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:28px 48px;"><img src="uploads/patrocinadores/sicoob.png" alt="Sicoob Ouro Verde" style="height:56px; width:auto; max-width:100%; object-fit:contain;"><img src="uploads/patrocinadores/sesi.png" alt="Sistema Fiep SESI" style="height:40px; width:auto; max-width:100%; object-fit:contain;"></div></div>
+    <div><p style="font-family:'Inter',sans-serif; font-size:12px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#8c85ff; text-align:center; margin:0 0 24px;">Apoio</p><div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:28px 48px;"><img src="uploads/patrocinadores/sebrae.png" alt="Sebrae" style="height:48px; width:auto; max-width:100%; object-fit:contain;"><img src="uploads/patrocinadores/utfpr.png" alt="UTFPR" style="height:40px; width:auto; max-width:100%; object-fit:contain;"><img src="uploads/patrocinadores/sociedade_rural.png" alt="Sociedade Rural do Paraná" style="height:64px; width:auto; max-width:100%; object-fit:contain;"><img src="uploads/patrocinadores/prefeitura.png" alt="Prefeitura de Londrina - Secretaria Municipal de Educação" style="height:60px; width:auto; max-width:100%; object-fit:contain;"><img src="uploads/patrocinadores/funcetic.png" alt="Funcetic" style="height:38px; width:auto; max-width:100%; object-fit:contain;"><img src="uploads/patrocinadores/araucaria.png" alt="Fundação Araucária" style="height:60px; width:auto; max-width:100%; object-fit:contain;"><img src="uploads/patrocinadores/parana.png" alt="Governo do Estado do Paraná" style="height:72px; width:auto; max-width:100%; object-fit:contain;"></div></div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer style="background:#0a0618; color:#ffffff; padding:56px 0 36px;">
+  <div class="inner">
+    <div class="grid-footer">
+      <div>
+        <a href="https://www.instagram.com/fitec.oficial" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; justify-content:center; width:52px; height:52px; border-radius:14px; background:linear-gradient(135deg,#f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%); margin-bottom:24px;">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="#ffffff"><path d="M12.0027 5.84808C8.59743 5.84808 5.85075 8.59477 5.85075 12C5.85075 15.4053 8.59743 18.1519 12.0027 18.1519C15.4079 18.1519 18.1546 15.4053 18.1546 12C18.1546 8.59477 15.4079 5.84808 12.0027 5.84808ZM12.0027 15.9996C9.80212 15.9996 8.00312 14.2059 8.00312 12C8.00312 9.7941 9.79677 8.00046 12.0027 8.00046C14.2086 8.00046 16.0022 9.7941 16.0022 12C16.0022 14.2059 14.2032 15.9996 12.0027 15.9996ZM19.8412 5.59644C19.8412 6.39421 19.1987 7.03135 18.4062 7.03135C17.6085 7.03135 16.9713 6.38885 16.9713 5.59644C16.9713 4.80402 17.6138 4.16153 18.4062 4.16153C19.1987 4.16153 19.8412 4.80402 19.8412 5.59644ZM23.9157 7.05277C23.8247 5.13063 23.3856 3.42801 21.9775 2.02522C20.5747 0.622429 18.8721 0.183388 16.9499 0.0870135C14.9689 -0.0254238 9.03112 -0.0254238 7.05008 0.0870135C5.1333 0.178034 3.43068 0.617075 2.02253 2.01986C0.614389 3.42265 0.180703 5.12527 0.0843279 7.04742C-0.0281093 9.02845 -0.0281093 14.9662 0.0843279 16.9472C0.175349 18.8694 0.614389 20.572 2.02253 21.9748C3.43068 23.3776 5.12794 23.8166 7.05008 23.913C9.03112 24.0254 14.9689 24.0254 16.9499 23.913C18.8721 23.822 20.5747 23.3829 21.9775 21.9748C23.3803 20.572 23.8193 18.8694 23.9157 16.9472C24.0281 14.9662 24.0281 9.03381 23.9157 7.05277ZM21.3564 19.0728C20.9388 20.1223 20.1303 20.9307 19.0755 21.3537C17.496 21.9802 13.7481 21.8356 12.0027 21.8356C10.2572 21.8356 6.50396 21.9748 4.92984 21.3537C3.88042 20.9361 3.07195 20.1276 2.64897 19.0728C2.02253 17.4934 2.16709 13.7455 2.16709 12C2.16709 10.2546 2.02789 6.50129 2.64897 4.92717C3.06659 3.87776 3.87507 3.06928 4.92984 2.6463C6.50931 2.01986 10.2572 2.16443 12.0027 2.16443C13.7481 2.16443 17.5014 2.02522 19.0755 2.6463C20.1249 3.06392 20.9334 3.8724 21.3564 4.92717C21.9828 6.50665 21.8383 10.2546 21.8383 12C21.8383 13.7455 21.9828 17.4987 21.3564 19.0728Z"></path></svg>
+        </a>
+        <p style="font-family:'Inter',sans-serif; font-size:16px; font-weight:700; color:#ffffff; margin-bottom:6px;">Contato</p>
+        <p style="font-family:'Inter',sans-serif; font-size:14px; color:rgba(255,255,255,0.5);">Organização oficial da FITEC</p>
+      </div>
+      <div>
+        <p style="font-family:'Inter',sans-serif; font-size:11px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:rgba(255,255,255,0.4); margin-bottom:10px;">Email</p>
+        <p style="font-family:'Inter',sans-serif; font-size:16px; color:#ffffff; margin-bottom:28px;">fitec.oficial@gmail.com</p>
+        <a href="https://www.instagram.com/fitec.oficial" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:8px; color:rgba(255,255,255,0.65); font-family:'Inter',sans-serif; font-size:14px;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.0027 5.84808C8.59743 5.84808 5.85075 8.59477 5.85075 12C5.85075 15.4053 8.59743 18.1519 12.0027 18.1519C15.4079 18.1519 18.1546 15.4053 18.1546 12C18.1546 8.59477 15.4079 5.84808 12.0027 5.84808ZM12.0027 15.9996C9.80212 15.9996 8.00312 14.2059 8.00312 12C8.00312 9.7941 9.79677 8.00046 12.0027 8.00046C14.2086 8.00046 16.0022 9.7941 16.0022 12C16.0022 14.2059 14.2032 15.9996 12.0027 15.9996ZM19.8412 5.59644C19.8412 6.39421 19.1987 7.03135 18.4062 7.03135C17.6085 7.03135 16.9713 6.38885 16.9713 5.59644C16.9713 4.80402 17.6138 4.16153 18.4062 4.16153C19.1987 4.16153 19.8412 4.80402 19.8412 5.59644ZM23.9157 7.05277C23.8247 5.13063 23.3856 3.42801 21.9775 2.02522C20.5747 0.622429 18.8721 0.183388 16.9499 0.0870135C14.9689 -0.0254238 9.03112 -0.0254238 7.05008 0.0870135C5.1333 0.178034 3.43068 0.617075 2.02253 2.01986C0.614389 3.42265 0.180703 5.12527 0.0843279 7.04742C-0.0281093 9.02845 -0.0281093 14.9662 0.0843279 16.9472C0.175349 18.8694 0.614389 20.572 2.02253 21.9748C3.43068 23.3776 5.12794 23.8166 7.05008 23.913C9.03112 24.0254 14.9689 24.0254 16.9499 23.913C18.8721 23.822 20.5747 23.3829 21.9775 21.9748C23.3803 20.572 23.8193 18.8694 23.9157 16.9472C24.0281 14.9662 24.0281 9.03381 23.9157 7.05277ZM21.3564 19.0728C20.9388 20.1223 20.1303 20.9307 19.0755 21.3537C17.496 21.9802 13.7481 21.8356 12.0027 21.8356C10.2572 21.8356 6.50396 21.9748 4.92984 21.3537C3.88042 20.9361 3.07195 20.1276 2.64897 19.0728C2.02253 17.4934 2.16709 13.7455 2.16709 12C2.16709 10.2546 2.02789 6.50129 2.64897 4.92717C3.06659 3.87776 3.87507 3.06928 4.92984 2.6463C6.50931 2.01986 10.2572 2.16443 12.0027 2.16443C13.7481 2.16443 17.5014 2.02522 19.0755 2.6463C20.1249 3.06392 20.9334 3.8724 21.3564 4.92717C21.9828 6.50665 21.8383 10.2546 21.8383 12C21.8383 13.7455 21.9828 17.4987 21.3564 19.0728Z"></path></svg>
+          @fitec.oficial
+        </a>
+      </div>
+    </div>
+    <div style="border-top:1px solid rgba(255,255,255,0.10); padding-top:24px;">
+      <p style="font-family:'Inter',sans-serif; font-size:13px; color:rgba(255,255,255,0.35);">© 2025. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+</x-dc>
+</body>
+</html>

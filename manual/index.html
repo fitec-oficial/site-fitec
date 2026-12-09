@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<template id="__bundler_thumbnail">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" fill="#1F1346"/>
+  <circle cx="50" cy="42" r="18" fill="#673de6"/>
+  <text x="50" y="48" font-family="Arial" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">F</text>
+  <text x="50" y="78" font-family="Arial" font-size="9" fill="#8c85ff" text-anchor="middle">FITEC</text>
+</svg>
+</template>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <title>Manual dos Finalistas e Orientadores | FITEC 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="true">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; background: #1F1346; }
+    a { text-decoration: none; }
+    .inner { max-width: 880px; margin: 0 auto; padding: 0 clamp(20px,4vw,40px); }
+    ul.doclist { list-style: none; padding-left: 0; }
+    ul.bullets { padding-left: 22px; }
+    ul.bullets li { margin-bottom: 10px; }
+    .card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 16px; padding: 24px 28px; }
+    .sched-row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 24px; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .sched-row:last-child { border-bottom: none; }
+    @media (max-width: 640px) {
+      .sched-row { grid-template-columns: 1fr; }
+      .hotel-grid { grid-template-columns: 1fr !important; }
+    }
+  </style>
+</helmet>
+
+<!-- NAV -->
+<nav style="position:sticky; top:0; z-index:100; height:68px; background:rgba(15,6,40,0.75); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); display:flex; align-items:center; justify-content:space-between; padding:0 clamp(20px,5vw,60px); border-bottom:1px solid rgba(255,255,255,0.08);">
+  <a href="../" style="display:inline-flex; align-items:center; gap:8px; color:rgba(255,255,255,0.65); font-family:'Inter',sans-serif; font-size:14px; font-weight:600;">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+    FITEC 2026
+  </a>
+  <span style="font-family:'Inter',sans-serif; font-size:13px; font-weight:700; color:#8c85ff; letter-spacing:0.06em; text-transform:uppercase;">Manual do Finalista</span>
+</nav>
+
+<!-- HERO -->
+<header style="position:relative; overflow:hidden; padding:72px 0 56px; background:linear-gradient(160deg,#1F1346 0%,#2a1760 60%,#3d2485 100%);">
+  <div style="position:absolute; top:-160px; right:-160px; width:640px; height:640px; background:radial-gradient(circle,rgba(103,61,230,0.35) 0%,transparent 65%); pointer-events:none;"></div>
+  <div class="inner" style="position:relative; z-index:1;">
+    <div style="display:inline-flex; align-items:center; gap:8px; background:rgba(140,133,255,0.13); border:1px solid rgba(140,133,255,0.32); border-radius:40px; padding:8px 20px; margin-bottom:24px;">
+      <span style="width:7px; height:7px; border-radius:50%; background:#8c85ff; display:inline-block; flex-shrink:0;"></span>
+      <span style="font-family:'Inter',sans-serif; font-size:13px; font-weight:700; color:#8c85ff; letter-spacing:0.07em; text-transform:uppercase;">25ª FITEC · 2026</span>
+    </div>
+    <h1 style="font-family:'Inter',sans-serif; font-size:clamp(30px,5vw,50px); font-weight:900; color:#ffffff; line-height:1.08; letter-spacing:-1px; margin-bottom:14px;">Manual dos Finalistas<br>e Orientadores</h1>
+    <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.3vw,18px); color:#a89cd4; margin-bottom:28px;">Feira de Inovação, Tecnologia e Ciências</p>
+    <p style="font-family:'Inter',sans-serif; font-size:16px; color:#ddd8f5; line-height:1.75; max-width:680px; margin-bottom:14px;">Caros finalistas e orientadores! Que alegria poder contar com o projeto de vocês em nossa feira de ciências. Agradecemos pelo empenho dedicado à pesquisa e pelo interesse em participar da FITEC – Feira de Inovação, Tecnologia e Ciências.</p>
+    <p style="font-family:'Inter',sans-serif; font-size:16px; color:#ddd8f5; line-height:1.75; max-width:680px; margin-bottom:14px;">Neste material, reunimos as principais orientações para a participação na 25ª FITEC, que acontecerá presencialmente nos dias <strong style="color:#ffffff;">05 a 09 de outubro de 2026</strong>, no Parque de Exposições Ney Braga, em Londrina – PR.</p>
+    <p style="font-family:'Inter',sans-serif; font-size:16px; color:#ddd8f5; line-height:1.75; max-width:680px;">Nesta edição, teremos a apresentação de <strong style="color:#ffffff;">266 projetos</strong>, desenvolvidos por estudantes do 6º ano do Ensino Fundamental Anos Finais ao 3º ano do Ensino Médio de escolas públicas e privadas de todo o Brasil. Leiam atentamente as instruções. Em caso de dúvida, contate-nos em <a href="mailto:fitec.oficial@gmail.com" style="color:#8c85ff;">fitec.oficial@gmail.com</a> ou pelo Instagram <a href="https://www.instagram.com/fitec.oficial" target="_blank" rel="noopener noreferrer" style="color:#8c85ff;">@fitec.oficial</a>.</p>
+  </div>
+</header>
+
+<main class="inner" style="padding:56px 0 80px; display:flex; flex-direction:column; gap:56px;">
+
+  <!-- 1. ORIENTAÇÕES GERAIS -->
+  <section>
+    <h2 style="font-family:'Inter',sans-serif; font-size:clamp(22px,2.6vw,30px); font-weight:800; color:#ffffff; margin-bottom:24px; padding-bottom:14px; border-bottom:2px solid rgba(140,133,255,0.3);">1. Orientações gerais</h2>
+
+    <h3 style="font-family:'Inter',sans-serif; font-size:19px; font-weight:700; color:#8c85ff; margin-bottom:12px;">Como confirmar a participação do projeto?</h3>
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:14px;">A confirmação da participação de cada projeto finalista e pagamento da inscrição dos estudantes participantes deverá ser realizada até <strong style="color:#ffffff;">10/08/2026</strong>. Para isso, é necessário:</p>
+    <ul class="bullets" style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.7; margin-bottom:20px;">
+      <li>Preencher o formulário eletrônico de confirmação pelo link: <a href="https://forms.gle/ybmZUDqKSG48MNxr6" target="_blank" rel="noopener noreferrer" style="color:#8c85ff; font-weight:600;">forms.gle/ybmZUDqKSG48MNxr6</a></li>
+      <li>Efetuar o pagamento da taxa de participação, no valor de <strong style="color:#ffffff;">R$180,00</strong> (cento e oitenta reais) por estudante (participante), que inclui: kit do finalista (camiseta, crachá, ecobag, garrafa e certificado online); traslados hotel/evento (partindo de um ponto de encontro central para o local de realização da feira) e a participação na feira.</li>
+    </ul>
+
+    <div class="card" style="margin-bottom:20px;">
+      <p style="font-family:'Inter',sans-serif; font-size:12px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:#8c85ff; margin-bottom:14px;">Dados para pagamento da taxa de participação</p>
+      <div style="display:flex; gap:40px; flex-wrap:wrap;">
+        <div>
+          <p style="font-family:'Inter',sans-serif; font-size:12px; color:rgba(255,255,255,0.5); margin-bottom:4px;">Chave PIX (CNPJ)</p>
+          <p style="font-family:'Inter',sans-serif; font-size:18px; font-weight:700; color:#ffffff;">42.962.262/0001-87</p>
+        </div>
+        <div>
+          <p style="font-family:'Inter',sans-serif; font-size:12px; color:rgba(255,255,255,0.5); margin-bottom:4px;">Favorecido</p>
+          <p style="font-family:'Inter',sans-serif; font-size:18px; font-weight:700; color:#ffffff;">Instituto Trilhar Interativa</p>
+        </div>
+      </div>
+    </div>
+
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:16px;">Projetos de escolas públicas podem ser isentos da taxa de participação. Para solicitar a isenção é necessário preencher o ofício disponibilizado abaixo e enviar por e-mail (<a href="mailto:fitec.oficial@gmail.com" style="color:#8c85ff;">fitec.oficial@gmail.com</a>) até dia <strong style="color:#ffffff;">03/08/2026</strong>.</p>
+    <a href="../uploads/oficio_isencao.docx" download="OFICIO_isencao_taxa_Fitec2026.docx" style="display:inline-flex; align-items:center; gap:10px; background:rgba(255,255,255,0.09); border:1px solid rgba(255,255,255,0.2); color:#ffffff; font-family:'Inter',sans-serif; font-size:14.5px; font-weight:600; padding:13px 22px; border-radius:12px; margin-bottom:32px;">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+      Baixar ofício de isenção da taxa
+    </a>
+
+    <h3 style="font-family:'Inter',sans-serif; font-size:19px; font-weight:700; color:#8c85ff; margin-bottom:12px;">1.2 Quais materiais os projetos devem apresentar?</h3>
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:14px;">Todos os projetos finalistas do Ensino Fundamental Anos Finais e do Ensino Médio terão direito a uma área de apresentação composta por:</p>
+    <ul class="bullets" style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.7; margin-bottom:20px;">
+      <li>1 (um) estande com suporte para o banner;</li>
+      <li>1 (uma) mesa de apoio nas dimensões 1,50x0,40m (capacidade máxima de 5kg);</li>
+      <li>1 (uma) cadeira.</li>
+    </ul>
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:16px;">Nesse espaço, os estudantes deverão expor:</p>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-bottom:20px;" class="hotel-grid">
+      <div class="card">
+        <p style="font-family:'Inter',sans-serif; font-size:13px; font-weight:700; color:#ffffff; text-align:center; margin-bottom:14px;">Itens obrigatórios</p>
+        <ul class="bullets" style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5; line-height:1.65;">
+          <li>Banner (pôster) de pesquisa impresso nas dimensões 0,90x1,20m</li>
+          <li>Relatório de Pesquisa/Artigo impresso, 2 (duas) cópias</li>
+          <li>Diário de Bordo</li>
+        </ul>
+      </div>
+      <div class="card">
+        <p style="font-family:'Inter',sans-serif; font-size:13px; font-weight:700; color:#ffffff; text-align:center; margin-bottom:14px;">Itens opcionais</p>
+        <ul class="bullets" style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5; line-height:1.65;">
+          <li>Materiais visuais de apoio (protótipo, imagens, objetos ilustrativos etc.)</li>
+        </ul>
+      </div>
+    </div>
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:14px;">Há um modelo de relatório atualizado que deverá ser enviado com a confirmação de participação na feira:</p>
+    <a href="../uploads/modelo_de_relatorio.docx" download="modelo_de_relatorio.docx" style="display:inline-flex; align-items:center; gap:10px; background:rgba(255,255,255,0.09); border:1px solid rgba(255,255,255,0.2); color:#ffffff; font-family:'Inter',sans-serif; font-size:14.5px; font-weight:600; padding:13px 22px; border-radius:12px; margin-bottom:32px;">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+      Baixar modelo de relatório 2026
+    </a>
+
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:14px;">É importante ressaltar que:</p>
+    <ul class="bullets" style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.7; margin-bottom:20px;">
+      <li>Os alunos apresentadores deverão permanecer posicionados nas laterais da mesa de exposição, dentro do perímetro delimitado pelo estande;</li>
+      <li>UMA das cópias do relatório deverá ser entregue durante o credenciamento; a outra ficará em exposição.</li>
+    </ul>
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:14px;">Os professores orientadores e acompanhantes deverão manter o espaço livre, a fim de possibilitar a adequada circulação de visitantes e avaliadores. Nos casos em que o protótipo não se ajuste ao estande, deverão ser buscadas alternativas de apresentação, tais como vídeos, fotografias ou outros recursos audiovisuais.</p>
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:14px;">Não serão permitidas demonstrações que envolvam:</p>
+    <ul class="bullets" style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.7; margin-bottom:14px;">
+      <li>Materiais inflamáveis, perfurocortantes ou potencialmente perigosos à saúde e integridade dos participantes;</li>
+      <li>Materiais biológicos (como seres vivos);</li>
+      <li>Qualquer elemento que ultrapasse a área destinada ao estande.</li>
+    </ul>
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:32px;">Os projetos que apresentarem alguma demonstração envolvendo os itens acima poderão ser desclassificados da competição. É de responsabilidade dos finalistas e de seus orientadores garantir que o texto esteja revisado e corresponda à versão final do projeto, uma vez que será publicado conforme informado no sistema.</p>
+
+    <h3 style="font-family:'Inter',sans-serif; font-size:19px; font-weight:700; color:#8c85ff; margin-bottom:12px;">1.3 Como ocorre a avaliação?</h3>
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:14px;">Cada projeto será avaliado por no mínimo 3 (três) avaliadores, compostos por profissionais graduados ou que estejam cursando os anos finais da graduação, bem como por professores universitários de diferentes instituições. Os estudantes devem preparar uma apresentação de 5 à 7 minutos, sintetizando as principais ideias e resultados alcançados no desenvolvimento do projeto.</p>
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:14px;">Os critérios de avaliação são compostos por:</p>
+    <ul class="bullets" style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.7; margin-bottom:32px;">
+      <li>Evidência da aplicação da metodologia científica ou de engenharia;</li>
+      <li>Clareza, domínio e postura durante a apresentação;</li>
+      <li>Coerência entre objetivos propostos e método empregado;</li>
+      <li>Resultados apresentados;</li>
+      <li>Originalidade e inovação;</li>
+      <li>Relevância e impacto social do projeto.</li>
+    </ul>
+
+    <h3 style="font-family:'Inter',sans-serif; font-size:19px; font-weight:700; color:#8c85ff; margin-bottom:12px;">1.4 Quais são os prêmios e categorias de apresentação?</h3>
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:14px;">Os alunos finalistas apresentarão seus projetos por Áreas do Conhecimento, divididos em duas subcategorias:</p>
+    <ul class="bullets" style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.7; margin-bottom:14px;">
+      <li><strong style="color:#ffffff;">Fitec Júnior:</strong> 6º ao 8º ano do Ensino Fundamental Anos Finais;</li>
+      <li><strong style="color:#ffffff;">Fitec:</strong> 9º ano ao Ensino Médio.</li>
+    </ul>
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:14px;">Em cada subcategoria haverá divisão por áreas do conhecimento: Ciências Humanas, Ciências Biológicas, Ciências Exatas e da Terra, Ciências da Saúde, Ciências Agrárias, Ciências Sociais e Engenharias. As premiações serão concedidas aos projetos que obtiverem as melhores pontuações em cada subcategoria, em suas respectivas áreas:</p>
+    <ul class="bullets" style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.7; margin-bottom:32px;">
+      <li><strong style="color:#ffffff;">Medalhas:</strong> bronze, prata e ouro para cada área do conhecimento, em ambas as subcategorias;</li>
+      <li><strong style="color:#ffffff;">Troféus:</strong> apenas aos melhores projetos (1º lugar) de cada área do conhecimento, em cada subcategoria;</li>
+      <li><strong style="color:#ffffff;">Certificados:</strong> para projetos premiados em prêmios de destaque;</li>
+      <li><strong style="color:#ffffff;">Credenciamentos:</strong> para participação em outras feiras de ciências parceiras da FITEC.</li>
+    </ul>
+
+    <h3 style="font-family:'Inter',sans-serif; font-size:19px; font-weight:700; color:#8c85ff; margin-bottom:12px;">1.5 Quais são os dias e horários das avaliações?</h3>
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:20px;">As avaliações acontecem no dia 06/10 (terça-feira), 07/10 (quarta-feira) e 08/10 (quinta-feira). Os finalistas deverão estar vestidos com a camiseta oficial do evento.</p>
+
+    <div class="card" style="margin-bottom:32px;">
+      <div class="sched-row" style="border-bottom:1px solid rgba(255,255,255,0.15); padding-bottom:10px; margin-bottom:6px;">
+        <p style="font-family:'Inter',sans-serif; font-size:12px; font-weight:700; color:#8c85ff; text-transform:uppercase; letter-spacing:0.06em;">Data</p>
+        <p style="font-family:'Inter',sans-serif; font-size:12px; font-weight:700; color:#8c85ff; text-transform:uppercase; letter-spacing:0.06em;">Horário das apresentações</p>
+      </div>
+      <div class="sched-row">
+        <p style="font-family:'Inter',sans-serif; font-size:15px; font-weight:700; color:#ffffff;">Terça-feira (06/10)</p>
+        <p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5; line-height:1.6;">10h45 às 12h30 — 1º período<br>13h45 às 18h30 — 2º período</p>
+      </div>
+      <div class="sched-row">
+        <p style="font-family:'Inter',sans-serif; font-size:15px; font-weight:700; color:#ffffff;">Quarta-feira (07/10)</p>
+        <p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5; line-height:1.6;">8h30 às 12h30 — 1º período<br>13h45 às 18h30 — 2º período<br>18h45 às 20h30 — 3º período</p>
+      </div>
+      <div class="sched-row">
+        <p style="font-family:'Inter',sans-serif; font-size:15px; font-weight:700; color:#ffffff;">Quinta-feira (08/10)</p>
+        <p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5; line-height:1.6;">8h30 às 12h30 — 1º período<br>13h45 às 18h30 — 2º período<br>18h45 às 20h30 — 3º período</p>
+      </div>
+    </div>
+    <p style="font-family:'Inter',sans-serif; font-size:13.5px; color:rgba(255,255,255,0.5); margin-bottom:32px;">*Os outros horários serão preenchidos com programações adicionais.</p>
+
+    <h3 style="font-family:'Inter',sans-serif; font-size:19px; font-weight:700; color:#8c85ff; margin-bottom:12px;">1.6 Programação</h3>
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:14px;">Durante a 25ª FITEC os estudantes finalistas e orientadores terão a oportunidade de participar de várias atividades como oficinas, palestras e a apresentação dos projetos.</p>
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:14px;">O evento acontecerá no Parque de Exposições Ney Braga – Av. Tiradentes, 6275, Cilo 2, Londrina – PR. O credenciamento e a exposição dos projetos se farão no <strong style="color:#ffffff;">Pavilhão Internacional</strong>, e as cerimônias de abertura e encerramento, assim como as oficinas para orientadores, serão no <strong style="color:#ffffff;">Auditório Molina</strong>. Na segunda-feira, 05/10, a permanência nos estandes não é obrigatória.</p>
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:14px;">A obrigatoriedade é apenas no período de liberação dos estandes. Uma vez que os alunos montarem o estande, fizerem o credenciamento dos projetos, e o estande for liberado pela equipe de organização, os mesmos podem se retirar do local.</p>
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:24px;">Durante a festa de integração no dia 06/10, os alunos finalistas poderão levar pins e objetos que tenham relação com a cidade/região, projeto ou escola para trocarem entre si.</p>
+
+    <div class="card" style="margin-bottom:16px;">
+      <p style="font-family:'Inter',sans-serif; font-size:15px; font-weight:800; color:#ffffff; margin-bottom:14px;">05/10 — segunda-feira</p>
+      <div class="sched-row">
+        <p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5;">Credenciamento dos projetos — Pavilhão Internacional</p>
+        <p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#a89cd4;">8h–12h · 13h30–18h30 · 19h–20h30</p>
+      </div>
+    </div>
+
+    <div class="card" style="margin-bottom:16px;">
+      <p style="font-family:'Inter',sans-serif; font-size:15px; font-weight:800; color:#ffffff; margin-bottom:14px;">06/10 — terça-feira</p>
+      <div class="sched-row"><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5;">Cerimônia de abertura — Auditório Molina</p><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#a89cd4;">9h–10h30</p></div>
+      <div class="sched-row"><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5;">1º período de avaliação + visitação pública — Pavilhão Internacional</p><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#a89cd4;">10h45–12h30</p></div>
+      <div class="sched-row"><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5;">Almoço — Pavilhão Garcia Villar</p><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#a89cd4;">12h30–13h45</p></div>
+      <div class="sched-row"><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5;">2º período de avaliação + visitação pública — Pavilhão Internacional</p><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#a89cd4;">13h45–18h30</p></div>
+      <div class="sched-row"><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5;">Oficinas para orientadores (somente orientadores) — Auditório Molina</p><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#a89cd4;">14h–15h · 15h–16h · 16h30–17h30</p></div>
+      <div class="sched-row"><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5;">Festa de Integração — Pavilhão Garcia Villar</p><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#a89cd4;">19h–20h30</p></div>
+    </div>
+
+    <div class="card" style="margin-bottom:16px;">
+      <p style="font-family:'Inter',sans-serif; font-size:15px; font-weight:800; color:#ffffff; margin-bottom:14px;">07/10 — quarta-feira</p>
+      <div class="sched-row"><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5;">1º período de avaliação + visitação pública — Pavilhão Internacional</p><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#a89cd4;">8h30–12h30</p></div>
+      <div class="sched-row"><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5;">Almoço — Pavilhão Garcia Villar</p><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#a89cd4;">12h30–13h45</p></div>
+      <div class="sched-row"><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5;">2º período de avaliação + visitação pública — Pavilhão Internacional</p><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#a89cd4;">13h45–18h30</p></div>
+      <div class="sched-row"><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5;">3º período de avaliação + visitação pública — Pavilhão Internacional</p><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#a89cd4;">18h45–20h30</p></div>
+    </div>
+
+    <div class="card" style="margin-bottom:16px;">
+      <p style="font-family:'Inter',sans-serif; font-size:15px; font-weight:800; color:#ffffff; margin-bottom:14px;">08/10 — quinta-feira</p>
+      <div class="sched-row"><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5;">1º período de avaliação + visitação pública — Pavilhão Internacional</p><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#a89cd4;">8h30–12h30</p></div>
+      <div class="sched-row"><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5;">Almoço — Pavilhão Garcia Villar</p><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#a89cd4;">12h30–13h45</p></div>
+      <div class="sched-row"><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5;">2º período de avaliação + visitação pública — Pavilhão Internacional</p><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#a89cd4;">13h45–18h30</p></div>
+      <div class="sched-row"><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5;">3º período de avaliação + visitação pública — Pavilhão Internacional</p><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#a89cd4;">18h45–20h30</p></div>
+    </div>
+
+    <div class="card" style="margin-bottom:16px;">
+      <p style="font-family:'Inter',sans-serif; font-size:15px; font-weight:800; color:#ffffff; margin-bottom:14px;">09/10 — sexta-feira</p>
+      <div class="sched-row"><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5;">Período livre para conhecer a cidade</p><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#a89cd4;">9h–18h</p></div>
+      <div class="sched-row"><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5;">Cerimônia de premiação e encerramento — Auditório Molina</p><p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#a89cd4;">19h–21h</p></div>
+    </div>
+    <p style="font-family:'Inter',sans-serif; font-size:13.5px; color:rgba(255,255,255,0.5);">**Programação sujeita a alteração.</p>
+  </section>
+
+  <!-- 2. HOSPEDAGEM -->
+  <section>
+    <h2 style="font-family:'Inter',sans-serif; font-size:clamp(22px,2.6vw,30px); font-weight:800; color:#ffffff; margin-bottom:20px; padding-bottom:14px; border-bottom:2px solid rgba(140,133,255,0.3);">2. Hospedagem</h2>
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:24px;">A hospedagem em Londrina é de responsabilidade dos alunos finalistas e seus acompanhantes. Caberá aos alunos/professores entrarem em contato com os hotéis e efetuarem a reserva. O comitê da FITEC estabeleceu uma parceria com alguns hotéis, e abaixo estão as opções sugeridas pelo evento:</p>
+    <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:16px;" class="hotel-grid">
+      <div class="card">
+        <p style="font-family:'Inter',sans-serif; font-size:15px; font-weight:800; color:#ffffff; margin-bottom:12px;">Hotel Cedro</p>
+        <p style="font-family:'Inter',sans-serif; font-size:14px; color:#ddd8f5; margin-bottom:4px;"><a href="mailto:reservas@cedrohotel.com.br" style="color:#8c85ff;">reservas@cedrohotel.com.br</a></p>
+        <p style="font-family:'Inter',sans-serif; font-size:14px; color:#a89cd4;">(43) 3315-7000</p>
+      </div>
+      <div class="card">
+        <p style="font-family:'Inter',sans-serif; font-size:15px; font-weight:800; color:#ffffff; margin-bottom:12px;">Hotel Sumatra</p>
+        <p style="font-family:'Inter',sans-serif; font-size:14px; color:#ddd8f5; margin-bottom:4px;"><a href="mailto:reservas@hotelsumatra.com.br" style="color:#8c85ff;">reservas@hotelsumatra.com.br</a></p>
+        <p style="font-family:'Inter',sans-serif; font-size:14px; color:#a89cd4;">(43) 3374-9238</p>
+      </div>
+      <div class="card">
+        <p style="font-family:'Inter',sans-serif; font-size:15px; font-weight:800; color:#ffffff; margin-bottom:12px;">Hotel JK Premium</p>
+        <p style="font-family:'Inter',sans-serif; font-size:14px; color:#ddd8f5; margin-bottom:4px;"><a href="mailto:reservas@jkpremium.com.br" style="color:#8c85ff;">reservas@jkpremium.com.br</a></p>
+        <p style="font-family:'Inter',sans-serif; font-size:14px; color:#a89cd4;">(43) 3371-8000</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. TRASLADOS -->
+  <section>
+    <h2 style="font-family:'Inter',sans-serif; font-size:clamp(22px,2.6vw,30px); font-weight:800; color:#ffffff; margin-bottom:20px; padding-bottom:14px; border-bottom:2px solid rgba(140,133,255,0.3);">3. Traslados para a feira</h2>
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:24px;">A FITEC disponibilizará traslado para todos os finalistas e seus orientadores, com ponto de encontro central. Abaixo, o itinerário do transporte nos dias de feira, seu ponto de partida e chegada.</p>
+    <div class="card" style="margin-bottom:24px;">
+      <div class="sched-row" style="border-bottom:1px solid rgba(255,255,255,0.15); padding-bottom:10px; margin-bottom:6px;">
+        <p style="font-family:'Inter',sans-serif; font-size:12px; font-weight:700; color:#8c85ff; text-transform:uppercase; letter-spacing:0.06em;">Ida para a feira</p>
+        <p style="font-family:'Inter',sans-serif; font-size:12px; font-weight:700; color:#8c85ff; text-transform:uppercase; letter-spacing:0.06em;">Volta da feira</p>
+      </div>
+      <div class="sched-row">
+        <p style="font-family:'Inter',sans-serif; font-size:14px; color:#ddd8f5; line-height:1.6;"><strong style="color:#ffffff;">Partida:</strong> Entrada principal do Hotel Cedro (Av. Juscelino Kubitschek, 200)<br><strong style="color:#ffffff;">Destino:</strong> Parque de Exposições Ney Braga<br><strong style="color:#ffffff;">Horário:</strong> 8h</p>
+        <p style="font-family:'Inter',sans-serif; font-size:14px; color:#ddd8f5; line-height:1.6;"><strong style="color:#ffffff;">Partida:</strong> Estacionamento do Pavilhão Internacional<br><strong style="color:#ffffff;">Destino:</strong> Entrada principal do Hotel Cedro<br><strong style="color:#ffffff;">Horário:</strong> 21h</p>
+      </div>
+    </div>
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:14px;">Participantes hospedados em outros hotéis ou locais deverão dirigir-se ao ponto de saída informado, caso desejem utilizar o transporte oficial. Para garantir lugar no traslado, é obrigatória a confirmação de participação por meio do formulário de confirmação dos finalistas.</p>
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:14px;">Observações importantes:</p>
+    <ul class="bullets" style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.7;">
+      <li>A confirmação é indispensável para que seja possível manejar os lugares de forma adequada a todos os interessados;</li>
+      <li>Participantes que não realizarem a confirmação prévia não terão lugar garantido no transporte;</li>
+      <li>O formulário deverá ser preenchido individualmente por cada pessoa que fará uso do traslado;</li>
+      <li>Ao preencher o Formulário do Finalista, o estudante deverá, obrigatoriamente, inserir o resumo final de seu projeto — utilizado na composição dos Anais da FITEC 2026.</li>
+    </ul>
+  </section>
+
+  <!-- 4. ALIMENTAÇÃO -->
+  <section>
+    <h2 style="font-family:'Inter',sans-serif; font-size:clamp(22px,2.6vw,30px); font-weight:800; color:#ffffff; margin-bottom:20px; padding-bottom:14px; border-bottom:2px solid rgba(140,133,255,0.3);">4. Alimentação no evento</h2>
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75;">A alimentação durante a feira será de responsabilidade dos estudantes finalistas e seus orientadores. No Parque de Exposições Ney Braga, local do evento, haverá uma praça de alimentação que oferecerá o almoço e alguns food trucks no decorrer do dia, disponíveis para visitantes, estudantes e orientadores. As refeições de almoço serão servidas pelo restaurante <strong style="color:#ffffff;">Toca do Cateto</strong>.</p>
+  </section>
+
+  <!-- 5. LOCAIS PARA CONHECER -->
+  <section>
+    <h2 style="font-family:'Inter',sans-serif; font-size:clamp(22px,2.6vw,30px); font-weight:800; color:#ffffff; margin-bottom:20px; padding-bottom:14px; border-bottom:2px solid rgba(140,133,255,0.3);">5. Locais para conhecer em Londrina</h2>
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:16px;">Londrina é uma cidade reconhecida por sua beleza e pela hospitalidade com que recebe visitantes de todas as regiões do Brasil. Alguns dos principais pontos turísticos da cidade:</p>
+    <ul class="bullets" style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.7; columns:2;">
+      <li>Lago Igapó</li>
+      <li>Museu Histórico de Londrina</li>
+      <li>Calçadão e Catedral Metropolitana</li>
+      <li>Parque Municipal Arthur Thomas</li>
+      <li>Shopping Catuaí</li>
+      <li>Shopping Boulevard</li>
+      <li>Universidade Estadual de Londrina (UEL)</li>
+      <li>Jardim Botânico de Londrina</li>
+    </ul>
+  </section>
+
+  <!-- 6. DOCUMENTOS OBRIGATÓRIOS -->
+  <section>
+    <h2 style="font-family:'Inter',sans-serif; font-size:clamp(22px,2.6vw,30px); font-weight:800; color:#ffffff; margin-bottom:20px; padding-bottom:14px; border-bottom:2px solid rgba(140,133,255,0.3);">6. Documentos obrigatórios</h2>
+
+    <div class="card" style="margin-bottom:16px;">
+      <p style="font-family:'Inter',sans-serif; font-size:15px; font-weight:700; color:#ffffff; margin-bottom:10px;">Modelo de Relatório 2026</p>
+      <p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5; line-height:1.65; margin-bottom:16px;">O relatório atualizado com os últimos resultados, de acordo com o modelo disponibilizado.</p>
+      <a href="../uploads/modelo_de_relatorio.docx" download="modelo_de_relatorio.docx" style="display:inline-flex; align-items:center; gap:10px; background:#673de6; color:#ffffff; font-family:'Inter',sans-serif; font-size:14.5px; font-weight:700; padding:13px 22px; border-radius:12px;">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+        Baixar modelo de relatório
+      </a>
+    </div>
+
+    <div class="card" style="margin-bottom:16px;">
+      <p style="font-family:'Inter',sans-serif; font-size:15px; font-weight:700; color:#ffffff; margin-bottom:10px;">1A · Termo de Autorização (Orientadores)</p>
+      <p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5; line-height:1.65; margin-bottom:16px;">Autorização para uso institucional de imagem, voz, trabalhos e conteúdos relacionados à participação. Baixe, preencha com os dados do orientador e do projeto, assine e reenvie em PDF.</p>
+      <a href="../uploads/termo_autorizacao_orientador.docx" download="1A_TERMO_AUTORIZACAO_ORIENTADOR.docx" style="display:inline-flex; align-items:center; gap:10px; background:#673de6; color:#ffffff; font-family:'Inter',sans-serif; font-size:14.5px; font-weight:700; padding:13px 22px; border-radius:12px;">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+        Baixar termo do orientador
+      </a>
+    </div>
+
+    <div class="card" style="margin-bottom:16px;">
+      <p style="font-family:'Inter',sans-serif; font-size:15px; font-weight:700; color:#ffffff; margin-bottom:10px;">1B · Termo de Autorização (Estudantes)</p>
+      <p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5; line-height:1.65; margin-bottom:16px;">Autorização para uso institucional de imagem, voz, trabalhos e conteúdos relacionados à participação dos estudantes na 25ª FITEC. Baixe, preencha, assine e reenvie em PDF.</p>
+      <a href="../uploads/termo_autorizacao_alunos.docx" download="1B_TERMO_AUTORIZACAO_ALUNOS.docx" style="display:inline-flex; align-items:center; gap:10px; background:#673de6; color:#ffffff; font-family:'Inter',sans-serif; font-size:14.5px; font-weight:700; padding:13px 22px; border-radius:12px;">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+        Baixar termo dos alunos
+      </a>
+    </div>
+
+    <div class="card" style="margin-bottom:32px;">
+      <p style="font-family:'Inter',sans-serif; font-size:15px; font-weight:700; color:#ffffff; margin-bottom:10px;">Termo de Autenticidade e Autoria do Projeto</p>
+      <p style="font-family:'Inter',sans-serif; font-size:14.5px; color:#ddd8f5; line-height:1.65; margin-bottom:16px;">Documento no qual o participante declara que o trabalho apresentado é original e foi desenvolvido pelos próprios autores, com orientação dos professores quando necessário. Baixe, preencha, assine e reenvie em PDF.</p>
+      <a href="../uploads/termo_autenticidade.docx" download="TERMO_AUTENTICIDADE_AUTORIA_PROJETO.docx" style="display:inline-flex; align-items:center; gap:10px; background:#673de6; color:#ffffff; font-family:'Inter',sans-serif; font-size:14.5px; font-weight:700; padding:13px 22px; border-radius:12px;">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+        Baixar termo de autenticidade
+      </a>
+    </div>
+
+    <div class="card" style="background:rgba(140,133,255,0.08); border-color:rgba(140,133,255,0.25);">
+      <p style="font-family:'Inter',sans-serif; font-size:14px; font-weight:700; color:#8c85ff; margin-bottom:6px;">Dúvidas</p>
+      <p style="font-family:'Inter',sans-serif; font-size:15px; color:#ddd8f5; line-height:1.7;">Em caso de dúvidas, entre em contato pelo e-mail <a href="mailto:fitec.oficial@gmail.com" style="color:#8c85ff; font-weight:600;">fitec.oficial@gmail.com</a> ou pelo WhatsApp <strong style="color:#ffffff;">(43) 99943-5270</strong>.</p>
+    </div>
+  </section>
+
+  <!-- APÊNDICE -->
+  <section>
+    <h2 style="font-family:'Inter',sans-serif; font-size:clamp(22px,2.6vw,30px); font-weight:800; color:#ffffff; margin-bottom:20px; padding-bottom:14px; border-bottom:2px solid rgba(140,133,255,0.3);">Apêndice</h2>
+    <p style="font-family:'Inter',sans-serif; font-size:15.5px; color:#ddd8f5; line-height:1.75; margin-bottom:24px;">Para os orientadores/acompanhantes que participarão do evento junto aos alunos, incluímos aqui os termos de hospedagem e viagem. Esses termos não são requeridos pela comissão organizadora, mas podem ser necessários para as escolas.</p>
+    <div style="display:flex; gap:16px; flex-wrap:wrap;">
+      <a href="../uploads/autorizacao_hospedagem.docx" download="Autorizacao_hospedagem_Fitec2026.docx" style="display:inline-flex; align-items:center; gap:10px; background:rgba(255,255,255,0.09); border:1px solid rgba(255,255,255,0.2); color:#ffffff; font-family:'Inter',sans-serif; font-size:14.5px; font-weight:600; padding:13px 22px; border-radius:12px;">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+        Autorização de hospedagem
+      </a>
+      <a href="../uploads/autorizacao_viagem.docx" download="Autorizacao_viagem_Fitec2026.docx" style="display:inline-flex; align-items:center; gap:10px; background:rgba(255,255,255,0.09); border:1px solid rgba(255,255,255,0.2); color:#ffffff; font-family:'Inter',sans-serif; font-size:14.5px; font-weight:600; padding:13px 22px; border-radius:12px;">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+        Autorização de viagem
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer style="background:#0a0618; color:#ffffff; padding:40px 0;">
+  <div class="inner" style="text-align:center;">
+    <p style="font-family:'Inter',sans-serif; font-size:13px; color:rgba(255,255,255,0.4);">25ª FITEC — Feira de Inovação, Tecnologia e Ciências · Instituto Trilhar</p>
+  </div>
+</footer>
+
+</x-dc>
+</body>
+</html>
