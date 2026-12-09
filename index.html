@@ -41,6 +41,7 @@
     .grid-3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 28px; }
     .grid-footer { display: grid; grid-template-columns: 2fr 1fr; gap: 60px; margin-bottom: 48px; align-items: start; }
     .grid-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; max-width: 680px; }
+    .grid-cards-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 
     .fotos-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
     .foto-grid-item { width: 100%; height: 220px; object-fit: cover; border-radius: 14px; box-shadow: 0 8px 30px rgba(0,0,0,0.35); }
@@ -53,7 +54,8 @@
       .grid-2,
       .grid-2-center,
       .grid-2-info,
-      .grid-footer { grid-template-columns: 1fr; gap: 32px; }
+      .grid-footer,
+      .grid-cards-2 { grid-template-columns: 1fr; gap: 32px; }
 
       .grid-3 { grid-template-columns: 1fr; gap: 16px; }
 
@@ -69,6 +71,7 @@
 <!-- ===== NAV FIXO ===== -->
 <nav style="position:fixed; top:0; left:0; right:0; z-index:100; height:72px; background:rgba(15,6,40,0.45); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); display:flex; align-items:center; justify-content:flex-end; padding:0 clamp(20px,5vw,80px);">
   <div style="display:flex; gap:10px; align-items:center;">
+    <a href="#resultados" style="background:rgba(140,133,255,0.15); color:#8c85ff; border:1px solid rgba(140,133,255,0.35); font-family:'Inter',sans-serif; font-size:15px; font-weight:600; padding:11px 20px; border-radius:28px; white-space:nowrap;">Resultados</a>
     <a href="#fitec-kids" style="background:rgba(62,162,221,0.15); color:#3ea2dd; border:1px solid rgba(62,162,221,0.35); font-family:'Inter',sans-serif; font-size:15px; font-weight:600; padding:11px 20px; border-radius:28px; white-space:nowrap;">FITEC Kids</a>
   </div>
 </nav>
@@ -92,118 +95,59 @@
 
 
 
-<!-- ===== SEÇÃO: Anais FITEC 2025 ===== -->
-<section class="sec-pad" style="background:#150b34; position:relative; overflow:hidden;">
+<!-- ===== SEÇÃO: Resultados da 25ª FITEC ===== -->
+<section id="resultados" class="sec-pad" style="background:#150b34; position:relative; overflow:hidden;">
   <div style="position:absolute; top:-180px; left:50%; transform:translateX(-50%); width:700px; height:700px; background:radial-gradient(circle,rgba(103,61,230,0.25) 0%,transparent 65%); pointer-events:none;"></div>
-  <div class="inner" style="position:relative; z-index:1; display:flex; flex-direction:column; align-items:center; text-align:center;">
-    <div style="display:inline-flex; align-items:center; gap:8px; background:rgba(140,133,255,0.12); border:1px solid rgba(140,133,255,0.25); border-radius:40px; padding:7px 16px; margin-bottom:24px;">
-      <span style="width:6px; height:6px; border-radius:50%; background:#8c85ff; display:inline-block;"></span>
-      <span style="font-family:'Inter',sans-serif; font-size:12px; font-weight:700; color:#8c85ff; letter-spacing:0.07em; text-transform:uppercase;">Publicação científica</span>
-    </div>
-    <h2 style="font-family:'Inter',sans-serif; font-size:clamp(26px,3.5vw,46px); font-weight:900; color:#ffffff; line-height:1.1; margin-bottom:20px; letter-spacing:-1px; max-width:680px;">Anais FITEC 2025</h2>
-    <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.2vw,18px); color:#c9c3e8; line-height:1.78; margin-bottom:36px; max-width:620px;">Confira os trabalhos científicos apresentados pelos estudantes na edição 2025 da Feira de Inovação, Tecnologia e Ciências.</p>
-    <a href="anais/2025/anais_2025.pdf" download="anais_fitec_2025.pdf" style="display:inline-flex; align-items:center; gap:10px; background:#ffffff; color:#1F1346; font-family:'Inter',sans-serif; font-size:16px; font-weight:700; padding:16px 32px; border-radius:28px;">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-      Baixar os Anais 2025
-    </a>
-  </div>
-</section>
-
-<!-- ===== SEÇÃO 2: Por que participar da FITEC? ===== -->
-<section class="sec-pad" style="background:linear-gradient(160deg,#1F1346 0%,#2f1c6a 60%,#3d2485 100%);">
-  <div class="inner">
-    <div>
-      <div>
-        <h1 style="font-family:'Inter',sans-serif; font-size:clamp(26px,3.5vw,46px); font-weight:800; color:#ffffff; line-height:1.15; margin-bottom:28px;">Por que participar da FITEC?</h1>
-        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.2vw,18px); color:#c9c3e8; line-height:1.78; margin-bottom:20px;">A FITEC é muito mais do que uma feira — é uma oportunidade única de transformar ideias em descobertas. Participar da Feira de Inovação, Tecnologia e Ciências é mergulhar no universo da pesquisa, ser impactado por soluções para problemas reais e mostrar seu potencial como jovem cientista para uma comunidade acadêmica extensa!</p>
-        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.2vw,18px); color:#c9c3e8; line-height:1.78; margin-bottom:20px;">A FITEC é o espaço ideal para quem tem curiosidade, criatividade e vontade de fazer a diferença! Nela você vive a experiência da pesquisa, é reconhecido pelo seu talento e conhece um futuro de possibilidades. A FITEC é o seu lugar, jovem cientista.</p>
-        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.2vw,18px); color:#ffffff; line-height:1.78; margin-bottom:40px; font-weight:700;">Descubra, experimente e inove. Te esperamos na 25ª da FITEC!</p>
-        <div class="fotos-grid">
-          <img class="foto-grid-item" src="uploads/foto1.JPG" alt="Foto da FITEC">
-          <img class="foto-grid-item" src="uploads/foto2.JPG" alt="Foto da FITEC">
-          <img class="foto-grid-item" src="uploads/foto3.JPG" alt="Foto da FITEC">
-          <img class="foto-grid-item" src="uploads/foto4.JPG" alt="Foto da FITEC">
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== SEÇÃO 3: Informações Importantes ===== -->
-<section class="sec-pad" style="background:linear-gradient(160deg,#2f1c6a 0%,#1F1346 100%);">
-  <div class="inner">
-    <div style="margin-bottom:48px;">
-      <h3 style="font-family:'Inter',sans-serif; font-size:clamp(24px,3vw,40px); font-weight:800; color:#ffffff; margin-bottom:12px;">Informações Importantes</h3>
-      <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.3vw,19px); color:#a89cd4;">Regulamento e documentos de referência da FITEC 2026.</p>
-    </div>
-    <div class="grid-2-info">
-      <div style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.12); border-radius:16px; padding:28px;">
-        <p style="font-family:'Inter',sans-serif; font-size:12px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:#8c85ff; margin-bottom:14px;">Formato de participação</p>
-        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.1vw,17px); color:#c9c3e8; line-height:1.78;">A exposição dos projetos acontece no formato presencial, na cidade de Londrina-PR. Podem expor seus projetos grupos de até 3 alunos ou alunos que conduzem pesquisas de forma individual.</p>
-      </div>
-      <div style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.12); border-radius:16px; padding:28px;">
-        <p style="font-family:'Inter',sans-serif; font-size:12px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:#8c85ff; margin-bottom:14px;">Quem pode participar?</p>
-        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.1vw,17px); color:#c9c3e8; line-height:1.78;">Estudantes de escolas públicas e privadas de todo o Brasil, a partir do 6° ano do Ensino Fundamental Anos Finais ao último ano do Ensino Médio regular/técnico.</p>
-      </div>
-    </div>
-    <div class="grid-btns">
-      <a href="uploads/edital_fitec.pdf" download="edital_fitec.pdf" style="background:#ffffff; color:#1F1346; font-family:'Inter',sans-serif; font-size:15px; font-weight:700; padding:16px 24px; border-radius:14px; display:flex; align-items:center; gap:10px; justify-content:center; text-align:center;">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-        Baixar edital da FITEC
-      </a>
-      <a href="uploads/modelo_relatorio_fitec.docx" download="modelo_relatorio_fitec.docx" style="background:rgba(255,255,255,0.10); color:#ffffff; border:1px solid rgba(255,255,255,0.25); font-family:'Inter',sans-serif; font-size:15px; font-weight:600; padding:16px 24px; border-radius:14px; display:flex; align-items:center; gap:10px; justify-content:center; text-align:center;">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-        Baixar modelo de relatório
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ===== SEÇÃO 4: FITEC KIDS 2026 ===== -->
-<section id="fitec-kids" class="sec-pad" style="position:relative; overflow:hidden; background:#150b34;">
   <div class="inner" style="position:relative; z-index:1;">
-    <div class="grid-2-center">
-      <div>
-        <h1 style="font-family:'Inter',sans-serif; font-size:clamp(30px,4vw,52px); font-weight:900; color:#ffffff; margin-bottom:28px;">FITEC KIDS 2026</h1>
-        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.1vw,17px); color:#ddd8f5; line-height:1.78; margin-bottom:20px;">A ciência começa nas primeiras descobertas. Por isso, acontece mais uma edição da FITEC Kids, feira dedicada aos pequenos pesquisadores da Educação Infantil ao 5º ano do Ensino Fundamental.</p>
-        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.1vw,17px); color:#ddd8f5; line-height:1.78; margin-bottom:20px;">Em 2026, a FITEC Kids receberá mais de 100 projetos de estudantes de todo o município, promovendo um ambiente de troca de experiências, criatividade e incentivo à investigação científica desde a infância. Acreditamos que despertar a curiosidade e valorizar as perguntas das crianças é o primeiro passo para formar cidadãos críticos, criativos e preparados para transformar o mundo.</p>
-        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.1vw,17px); color:#ddd8f5; line-height:1.78; margin-bottom:36px;">Confira a lista de projetos finalistas da FITEC Kids.</p>
-        <a href="finalistas-kids/" style="display:inline-flex; align-items:center; gap:10px; background:#3ea2dd; color:#ffffff; font-family:'Inter',sans-serif; font-size:16px; font-weight:700; padding:16px 32px; border-radius:28px;">
-          Ver finalistas Kids
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-        </a>
+    <div style="text-align:center; margin-bottom:44px;">
+      <div style="display:inline-flex; align-items:center; gap:8px; background:rgba(140,133,255,0.12); border:1px solid rgba(140,133,255,0.25); border-radius:40px; padding:7px 16px; margin-bottom:24px;">
+        <span style="width:6px; height:6px; border-radius:50%; background:#8c85ff; display:inline-block;"></span>
+        <span style="font-family:'Inter',sans-serif; font-size:12px; font-weight:700; color:#8c85ff; letter-spacing:0.07em; text-transform:uppercase;">Edição 2026</span>
       </div>
-      <div>
-      <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
-        <div class="kids-photo-box" style="grid-column:1 / -1; height:280px;"><img class="kids-photo" src="uploads/kids1.jpeg" alt="FITEC Kids"></div>
-        <div class="kids-photo-box" style="height:200px;"><img class="kids-photo" src="uploads/kids2.jpeg" alt="FITEC Kids"></div>
-        <div class="kids-photo-box" style="height:200px;"><img class="kids-photo" src="uploads/kids3.jpeg" alt="FITEC Kids"></div>
-      </div>
-      </div>
+      <h2 style="font-family:'Inter',sans-serif; font-size:clamp(26px,3.5vw,46px); font-weight:900; color:#ffffff; line-height:1.1; margin-bottom:16px; letter-spacing:-1px;">Resultados da 25ª FITEC</h2>
+      <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.2vw,18px); color:#c9c3e8; line-height:1.6; max-width:560px; margin:0 auto;">Projetos selecionados, convocações e publicações da edição que já passou.</p>
     </div>
-  </div>
-</section>
-
-<!-- ===== SEÇÃO 6: Localização ===== -->
-<section class="sec-pad" style="background:linear-gradient(160deg,#2f1c6a 0%,#1F1346 100%);">
-  <div class="inner">
-    <div class="grid-2">
-      <div>
-        <h3 style="font-family:'Inter',sans-serif; font-size:clamp(24px,3vw,40px); font-weight:800; color:#ffffff; margin-bottom:24px;">Localização</h3>
-        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.1vw,17px); color:#c9c3e8; line-height:1.78; margin-bottom:16px;">A FITEC - Feira de Inovação, Tecnologia e Ciências&nbsp;será realizada no Parque de Exposições Governador Ney Braga, em Londrina – PR.</p>
-        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.1vw,17px); color:#c9c3e8; line-height:1.78; margin-bottom:40px;">O espaço é amplamente utilizado para eventos de grande porte na cidade, oferecendo infraestrutura adequada para exposição de projetos, circulação de visitantes e realização de atividades científicas.</p>
-        <div style="display:grid; grid-template-columns:1fr; gap:24px;">
-          <div style="border-left:3px solid #673de6; padding-left:16px;">
-            <p style="font-family:'Inter',sans-serif; font-size:12px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:#8c85ff; margin-bottom:10px;">Endereço</p>
-            <p style="font-family:'Inter',sans-serif; font-size:15px; color:#ddd8f5; line-height:1.6;">Av. Tiradentes, 6275 - Cilo 2, Londrina - PR, 86072-000</p>
-          </div>
-          
+    <div class="grid-cards-2">
+      <a href="lista-finalistas/" style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.14); border-radius:16px; padding:28px; display:flex; align-items:center; gap:18px;">
+        <div style="width:48px; height:48px; border-radius:12px; background:rgba(140,133,255,0.18); display:flex; align-items:center; justify-content:center; flex-shrink:0;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8c85ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"></path><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>
         </div>
-      </div>
-      <div>
-        <iframe src="https://maps.google.com/maps?q=Parque+de+Expo+Governador+Ney+Braga+Av+Tiradentes+6275+Londrina+PR&amp;output=embed" width="100%" height="420" style="border:0; border-radius:16px; box-shadow:0 8px 32px rgba(0,0,0,0.4); display:block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Localização da FITEC">
-        </iframe>
-      </div>
+        <div style="flex:1;">
+          <p style="font-family:'Inter',sans-serif; font-size:16px; font-weight:700; color:#ffffff; margin-bottom:3px;">Lista de Finalistas</p>
+          <p style="font-family:'Inter',sans-serif; font-size:13px; color:rgba(255,255,255,0.45);">266 projetos selecionados</p>
+        </div>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+      </a>
+      <a href="segunda-chamada/" style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.14); border-radius:16px; padding:28px; display:flex; align-items:center; gap:18px;">
+        <div style="width:48px; height:48px; border-radius:12px; background:rgba(140,133,255,0.18); display:flex; align-items:center; justify-content:center; flex-shrink:0;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8c85ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 6l-10 7L2 6"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg>
+        </div>
+        <div style="flex:1;">
+          <p style="font-family:'Inter',sans-serif; font-size:16px; font-weight:700; color:#ffffff; margin-bottom:3px;">Segunda Chamada</p>
+          <p style="font-family:'Inter',sans-serif; font-size:13px; color:rgba(255,255,255,0.45);">Projetos convocados na 2ª chamada</p>
+        </div>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+      </a>
+      <a href="finalistas-kids/" style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.14); border-radius:16px; padding:28px; display:flex; align-items:center; gap:18px;">
+        <div style="width:48px; height:48px; border-radius:12px; background:rgba(62,162,221,0.18); display:flex; align-items:center; justify-content:center; flex-shrink:0;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3ea2dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M6 21v-2a6 6 0 0 1 12 0v2"></path></svg>
+        </div>
+        <div style="flex:1;">
+          <p style="font-family:'Inter',sans-serif; font-size:16px; font-weight:700; color:#ffffff; margin-bottom:3px;">Finalistas Kids</p>
+          <p style="font-family:'Inter',sans-serif; font-size:13px; color:rgba(255,255,255,0.45);">Resultado da FITEC Kids 2026</p>
+        </div>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+      </a>
+      <a href="anais/2025/anais_2025.pdf" download="anais_fitec_2025.pdf" style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.14); border-radius:16px; padding:28px; display:flex; align-items:center; gap:18px;">
+        <div style="width:48px; height:48px; border-radius:12px; background:rgba(140,133,255,0.18); display:flex; align-items:center; justify-content:center; flex-shrink:0;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8c85ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+        </div>
+        <div style="flex:1;">
+          <p style="font-family:'Inter',sans-serif; font-size:16px; font-weight:700; color:#ffffff; margin-bottom:3px;">Anais FITEC 2025</p>
+          <p style="font-family:'Inter',sans-serif; font-size:13px; color:rgba(255,255,255,0.45);">Publicação científica (download)</p>
+        </div>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+      </a>
     </div>
   </div>
 </section>
@@ -250,6 +194,105 @@
   </div>
 </section>
 
+<!-- ===== SEÇÃO 2: Por que participar da FITEC? ===== -->
+<section class="sec-pad" style="background:linear-gradient(160deg,#1F1346 0%,#2f1c6a 60%,#3d2485 100%);">
+  <div class="inner">
+    <div>
+      <div>
+        <h1 style="font-family:'Inter',sans-serif; font-size:clamp(26px,3.5vw,46px); font-weight:800; color:#ffffff; line-height:1.15; margin-bottom:28px;">Por que participar da FITEC?</h1>
+        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.2vw,18px); color:#c9c3e8; line-height:1.78; margin-bottom:20px;">A FITEC é muito mais do que uma feira — é uma oportunidade única de transformar ideias em descobertas. Participar da Feira de Inovação, Tecnologia e Ciências é mergulhar no universo da pesquisa, ser impactado por soluções para problemas reais e mostrar seu potencial como jovem cientista para uma comunidade acadêmica extensa!</p>
+        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.2vw,18px); color:#c9c3e8; line-height:1.78; margin-bottom:20px;">A FITEC é o espaço ideal para quem tem curiosidade, criatividade e vontade de fazer a diferença! Nela você vive a experiência da pesquisa, é reconhecido pelo seu talento e conhece um futuro de possibilidades. A FITEC é o seu lugar, jovem cientista.</p>
+        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.2vw,18px); color:#ffffff; line-height:1.78; margin-bottom:40px; font-weight:700;">Descubra, experimente e inove. Em breve, mais novidades sobre a próxima edição da FITEC!</p>
+        <div class="fotos-grid">
+          <img class="foto-grid-item" src="uploads/foto1.JPG" alt="Foto da FITEC">
+          <img class="foto-grid-item" src="uploads/foto2.JPG" alt="Foto da FITEC">
+          <img class="foto-grid-item" src="uploads/foto3.JPG" alt="Foto da FITEC">
+          <img class="foto-grid-item" src="uploads/foto4.JPG" alt="Foto da FITEC">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SEÇÃO 3: Informações Importantes ===== -->
+<section class="sec-pad" style="background:linear-gradient(160deg,#2f1c6a 0%,#1F1346 100%);">
+  <div class="inner">
+    <div style="margin-bottom:48px;">
+      <h3 style="font-family:'Inter',sans-serif; font-size:clamp(24px,3vw,40px); font-weight:800; color:#ffffff; margin-bottom:12px;">Informações Importantes</h3>
+      <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.3vw,19px); color:#a89cd4;">Regulamento e documentos de referência da 25ª FITEC (2026), mantidos aqui como material de consulta enquanto preparamos a próxima edição.</p>
+    </div>
+    <div class="grid-2-info">
+      <div style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.12); border-radius:16px; padding:28px;">
+        <p style="font-family:'Inter',sans-serif; font-size:12px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:#8c85ff; margin-bottom:14px;">Formato de participação</p>
+        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.1vw,17px); color:#c9c3e8; line-height:1.78;">A exposição dos projetos acontece no formato presencial, na cidade de Londrina-PR. Podem expor seus projetos grupos de até 3 alunos ou alunos que conduzem pesquisas de forma individual.</p>
+      </div>
+      <div style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.12); border-radius:16px; padding:28px;">
+        <p style="font-family:'Inter',sans-serif; font-size:12px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:#8c85ff; margin-bottom:14px;">Quem pode participar?</p>
+        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.1vw,17px); color:#c9c3e8; line-height:1.78;">Estudantes de escolas públicas e privadas de todo o Brasil, a partir do 6° ano do Ensino Fundamental Anos Finais ao último ano do Ensino Médio regular/técnico.</p>
+      </div>
+    </div>
+    <div class="grid-btns">
+      <a href="uploads/edital_fitec.pdf" download="edital_fitec.pdf" style="background:#ffffff; color:#1F1346; font-family:'Inter',sans-serif; font-size:15px; font-weight:700; padding:16px 24px; border-radius:14px; display:flex; align-items:center; gap:10px; justify-content:center; text-align:center;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+        Baixar edital da FITEC
+      </a>
+      <a href="uploads/modelo_relatorio_fitec.docx" download="modelo_relatorio_fitec.docx" style="background:rgba(255,255,255,0.10); color:#ffffff; border:1px solid rgba(255,255,255,0.25); font-family:'Inter',sans-serif; font-size:15px; font-weight:600; padding:16px 24px; border-radius:14px; display:flex; align-items:center; gap:10px; justify-content:center; text-align:center;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+        Baixar modelo de relatório
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SEÇÃO 4: FITEC KIDS 2026 ===== -->
+<section id="fitec-kids" class="sec-pad" style="position:relative; overflow:hidden; background:#150b34;">
+  <div class="inner" style="position:relative; z-index:1;">
+    <div class="grid-2-center">
+      <div>
+        <h1 style="font-family:'Inter',sans-serif; font-size:clamp(30px,4vw,52px); font-weight:900; color:#ffffff; margin-bottom:28px;">FITEC KIDS 2026</h1>
+        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.1vw,17px); color:#ddd8f5; line-height:1.78; margin-bottom:20px;">A ciência começa nas primeiras descobertas. Por isso existe a FITEC Kids, feira dedicada aos pequenos pesquisadores da Educação Infantil ao 5º ano do Ensino Fundamental.</p>
+        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.1vw,17px); color:#ddd8f5; line-height:1.78; margin-bottom:20px;">Em 2026, a FITEC Kids recebeu mais de 100 projetos de estudantes de todo o município, promovendo um ambiente de troca de experiências, criatividade e incentivo à investigação científica desde a infância. Acreditamos que despertar a curiosidade e valorizar as perguntas das crianças é o primeiro passo para formar cidadãos críticos, criativos e preparados para transformar o mundo.</p>
+        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.1vw,17px); color:#ddd8f5; line-height:1.78; margin-bottom:36px;">Confira a lista de projetos finalistas da FITEC Kids.</p>
+        <a href="finalistas-kids/" style="display:inline-flex; align-items:center; gap:10px; background:#3ea2dd; color:#ffffff; font-family:'Inter',sans-serif; font-size:16px; font-weight:700; padding:16px 32px; border-radius:28px;">
+          Ver finalistas Kids
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+      <div>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
+        <div class="kids-photo-box" style="grid-column:1 / -1; height:280px;"><img class="kids-photo" src="uploads/kids1.jpeg" alt="FITEC Kids"></div>
+        <div class="kids-photo-box" style="height:200px;"><img class="kids-photo" src="uploads/kids2.jpeg" alt="FITEC Kids"></div>
+        <div class="kids-photo-box" style="height:200px;"><img class="kids-photo" src="uploads/kids3.jpeg" alt="FITEC Kids"></div>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SEÇÃO 6: Localização ===== -->
+<section class="sec-pad" style="background:linear-gradient(160deg,#2f1c6a 0%,#1F1346 100%);">
+  <div class="inner">
+    <div class="grid-2">
+      <div>
+        <h3 style="font-family:'Inter',sans-serif; font-size:clamp(24px,3vw,40px); font-weight:800; color:#ffffff; margin-bottom:24px;">Localização</h3>
+        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.1vw,17px); color:#c9c3e8; line-height:1.78; margin-bottom:16px;">A FITEC - Feira de Inovação, Tecnologia e Ciências&nbsp;acontece no Parque de Exposições Governador Ney Braga, em Londrina – PR.</p>
+        <p style="font-family:'Inter',sans-serif; font-size:clamp(15px,1.1vw,17px); color:#c9c3e8; line-height:1.78; margin-bottom:40px;">O espaço é amplamente utilizado para eventos de grande porte na cidade, oferecendo infraestrutura adequada para exposição de projetos, circulação de visitantes e realização de atividades científicas.</p>
+        <div style="display:grid; grid-template-columns:1fr; gap:24px;">
+          <div style="border-left:3px solid #673de6; padding-left:16px;">
+            <p style="font-family:'Inter',sans-serif; font-size:12px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:#8c85ff; margin-bottom:10px;">Endereço</p>
+            <p style="font-family:'Inter',sans-serif; font-size:15px; color:#ddd8f5; line-height:1.6;">Av. Tiradentes, 6275 - Cilo 2, Londrina - PR, 86072-000</p>
+          </div>
+          
+        </div>
+      </div>
+      <div>
+        <iframe src="https://maps.google.com/maps?q=Parque+de+Expo+Governador+Ney+Braga+Av+Tiradentes+6275+Londrina+PR&amp;output=embed" width="100%" height="420" style="border:0; border-radius:16px; box-shadow:0 8px 32px rgba(0,0,0,0.4); display:block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Localização da FITEC">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ===== PATROCINADORES ===== -->
 <section style="background:#0a0618; color:#ffffff; padding:64px 0 16px; border-top:1px solid rgba(255,255,255,0.08);">
   <div class="inner" style="display:flex; flex-direction:column; gap:52px;">
@@ -280,7 +323,7 @@
       </div>
     </div>
     <div style="border-top:1px solid rgba(255,255,255,0.10); padding-top:24px;">
-      <p style="font-family:'Inter',sans-serif; font-size:13px; color:rgba(255,255,255,0.35);">© 2025. All rights reserved.</p>
+      <p style="font-family:'Inter',sans-serif; font-size:13px; color:rgba(255,255,255,0.35);">© 2026. All rights reserved.</p>
     </div>
   </div>
 </footer>
